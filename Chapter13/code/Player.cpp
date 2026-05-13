@@ -114,7 +114,7 @@ void Player::stopDown()
     m_DownPressed = false;
 }
 
-void Player::update(float elapsedTime, Vector2i mousePosition)
+void Player::update(float elapsedTime, Vector2f mousePosition)
 {
     if (m_UpPressed)
     {

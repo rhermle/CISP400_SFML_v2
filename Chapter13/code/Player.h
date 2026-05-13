@@ -65,7 +65,7 @@ class Player
         void stopUp();
         void stopDown();
         // We will call this function once every frame
-        void update(float elapsedTime, Vector2i mousePosition);
+        void update(float elapsedTime, Vector2f mousePosition);
         // Give the player a speed boost
         void upgradeSpeed();
         // Give the player some health

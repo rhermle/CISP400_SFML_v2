@@ -463,7 +463,7 @@ int main()
             spriteCrosshair.setPosition(mouseWorldPosition);
 
             // Update the player
-            player.update(dtAsSeconds, Mouse::getPosition());
+            player.update(dtAsSeconds, mouseWorldPosition);
             // Make a note of the players new position
             Vector2f playerPosition(player.getCenter());
 
